@@ -1,0 +1,14 @@
+{
+  "slug": "hello-world",
+  "distribution": "dev",
+  "en": {
+    "title": "Hello World",
+    "category": "From Preptra",
+    "description": "A welcome to the Preptra Blog and a simple way to start exploring your exam."
+  },
+  "hi": {
+    "title": "नमस्ते दुनिया",
+    "category": "Preptra की ओर से",
+    "description": "Preptra ब्लॉग में आपका स्वागत है। आइए, एक टॉपिक से अपनी परीक्षा को समझने की शुरुआत करें।"
+  }
+}
